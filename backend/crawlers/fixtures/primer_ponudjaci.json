@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Igraonica Duga",
+    "category": "venue",
+    "city": "Subotica",
+    "address": "Korzo 12",
+    "description": "Igraonica u centru Subotice sa salom za rođendane do 25 dece.",
+    "price_min": 10000,
+    "price_max": 22000,
+    "rating": 4.5,
+    "capacity": 25,
+    "age_min": 2,
+    "age_max": 10,
+    "phone": "+381 24 555 111",
+    "tags": ["igraonica", "centar"]
+  },
+  {
+    "name": "Animator Pera Pajac",
+    "category": "entertainer",
+    "city": "Subotica",
+    "description": "Klovn i mađioničar sa 10 godina iskustva.",
+    "price_min": 6000,
+    "price_max": 11000,
+    "rating": 4.6,
+    "age_min": 2,
+    "age_max": 9,
+    "phone": "+381 63 222 333",
+    "tags": ["klovn", "mađioničar"]
+  },
+  {
+    "name": "Torte Snežana",
+    "category": "cake_shop",
+    "city": "Subotica",
+    "description": "Tematske dečije torte po porudžbini.",
+    "price_min": 3200,
+    "price_max": 7500,
+    "rating": 4.8,
+    "phone": "+381 24 666 777",
+    "tags": ["tematske torte"]
+  }
+]
